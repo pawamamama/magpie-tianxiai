@@ -1,0 +1,9 @@
+node_modules/
+captures/
+_archive/
+scripts/capture/keys/
+*.mitm
+*.tgz
+*.log
+.env
+token.txt
